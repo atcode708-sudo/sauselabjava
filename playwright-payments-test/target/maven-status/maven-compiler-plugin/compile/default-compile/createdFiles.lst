@@ -1,0 +1,8 @@
+pages\BasePage.class
+core\PlaywrightFactory.class
+pages\LoginPage.class
+constants\FrameworkConstants.class
+utils\JsonUtils.class
+utils\LoggerUtil.class
+utils\ImageComparator.class
+utils\ConfigManager.class

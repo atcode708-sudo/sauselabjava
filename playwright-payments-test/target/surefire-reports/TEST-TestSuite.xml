@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="17.292" tests="2" errors="0" skipped="1" failures="1">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\My_Automation_Work\playwright-payments-lexisnexis\target\test-classes;C:\My_Automation_Work\playwright-payments-lexisnexis\target\classes;C:\Users\Administrator\.m2\repository\com\microsoft\playwright\playwright\1.43.0\playwright-1.43.0.jar;C:\Users\Administrator\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Administrator\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Administrator\.m2\repository\com\microsoft\playwright\driver\1.43.0\driver-1.43.0.jar;C:\Users\Administrator\.m2\repository\com\microsoft\playwright\driver-bundle\1.43.0\driver-bundle-1.43.0.jar;C:\Users\Administrator\.m2\repository\org\testng\testng\7.9.0\testng-7.9.0.jar;C:\Users\Administrator\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Administrator\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Administrator\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Administrator\.m2\repository\io\qameta\allure\allure-testng\2.24.0\allure-testng-2.24.0.jar;C:\Users\Administrator\.m2\repository\io\qameta\allure\allure-java-commons\2.24.0\allure-java-commons-2.24.0.jar;C:\Users\Administrator\.m2\repository\io\qameta\allure\allure-model\2.24.0\allure-model-2.24.0.jar;C:\Users\Administrator\.m2\repository\io\qameta\allure\allure-test-filter\2.24.0\allure-test-filter-2.24.0.jar;C:\Users\Administrator\.m2\repository\org\json\json\20240303\json-20240303.jar;C:\Users\Administrator\.m2\repository\io\github\cdimascio\dotenv-java\3.0.0\dotenv-java-3.0.0.jar;C:\Users\Administrator\.m2\repository\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;C:\Users\Administrator\.m2\repository\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\Administrator\AppData\Local\Temp\surefire3571490976689442414\surefirebooter-20260422203803312_3.jar C:\Users\Administrator\AppData\Local\Temp\surefire3571490976689442414 2026-04-22T20-38-03_015-jvmRun1 surefire-20260422203803312_1tmp surefire_0-20260422203803312_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\My_Automation_Work\playwright-payments-lexisnexis\target\test-classes;C:\My_Automation_Work\playwright-payments-lexisnexis\target\classes;C:\Users\Administrator\.m2\repository\com\microsoft\playwright\playwright\1.43.0\playwright-1.43.0.jar;C:\Users\Administrator\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Administrator\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Administrator\.m2\repository\com\microsoft\playwright\driver\1.43.0\driver-1.43.0.jar;C:\Users\Administrator\.m2\repository\com\microsoft\playwright\driver-bundle\1.43.0\driver-bundle-1.43.0.jar;C:\Users\Administrator\.m2\repository\org\testng\testng\7.9.0\testng-7.9.0.jar;C:\Users\Administrator\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Administrator\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Administrator\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Administrator\.m2\repository\io\qameta\allure\allure-testng\2.24.0\allure-testng-2.24.0.jar;C:\Users\Administrator\.m2\repository\io\qameta\allure\allure-java-commons\2.24.0\allure-java-commons-2.24.0.jar;C:\Users\Administrator\.m2\repository\io\qameta\allure\allure-model\2.24.0\allure-model-2.24.0.jar;C:\Users\Administrator\.m2\repository\io\qameta\allure\allure-test-filter\2.24.0\allure-test-filter-2.24.0.jar;C:\Users\Administrator\.m2\repository\org\json\json\20240303\json-20240303.jar;C:\Users\Administrator\.m2\repository\io\github\cdimascio\dotenv-java\3.0.0\dotenv-java-3.0.0.jar;C:\Users\Administrator\.m2\repository\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;C:\Users\Administrator\.m2\repository\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Administrator"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\My_Automation_Work\playwright-payments-lexisnexis"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Administrator\AppData\Local\Temp\surefire3571490976689442414\surefirebooter-20260422203803312_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.12+8-LTS-286"/>
+    <property name="user.name" value="Administrator"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Administrator\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\ADMINI~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.12"/>
+    <property name="user.dir" value="C:\My_Automation_Work\playwright-payments-lexisnexis"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Users\Administrator\AppData\Local\Muse Hub\lib;C:\Program Files\nodejs\;C:\Program Files\Microsoft VS Code\bin;C:\My_Software\apache-maven-3.9.15-bin\apache-maven-3.9.15\bin;C:\Users\Administrator\AppData\Local\Microsoft\WindowsApps;C:\Users\Administrator\AppData\Local\Muse Hub\lib;C:\Users\Administrator\AppData\Roaming\npm;c:\Users\Administrator\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.12+8-LTS-286"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="loginTest" classname="tests.UITests" time="0.0">
+    <skipped message="Error {&#10;  message=&apos;value: expected string, got undefined&#10;  name=&apos;Error&#10;  stack=&apos;Error: value: expected string, got undefined&#10;    at tString (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\validatorPrimitives.js:58:9)&#10;    at C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\validatorPrimitives.js:107:21&#10;    at DispatcherConnection.dispatch (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\server\dispatchers\dispatcher.js:281:21)&#10;    at transport.onmessage (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\cli\driver.js:52:57)&#10;    at Immediate._onImmediate (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\transport.js:77:34)&#10;    at process.processImmediate (node:internal/timers:478:21)&#10;}"/>
+    <system-out><![CDATA[20:38:16 [TestNG-test-Regression-1] INFO  tests.UITests - Running login test!!
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="loginTest" classname="tests.UITests" time="0.03">
+    <failure message="Error {&#10;  message=&apos;value: expected string, got undefined&#10;  name=&apos;Error&#10;  stack=&apos;Error: value: expected string, got undefined&#10;    at tString (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\validatorPrimitives.js:58:9)&#10;    at C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\validatorPrimitives.js:107:21&#10;    at DispatcherConnection.dispatch (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\server\dispatchers\dispatcher.js:281:21)&#10;    at transport.onmessage (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\cli\driver.js:52:57)&#10;    at Immediate._onImmediate (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\transport.js:77:34)&#10;    at process.processImmediate (node:internal/timers:478:21)&#10;}" type="com.microsoft.playwright.PlaywrightException"><![CDATA[com.microsoft.playwright.PlaywrightException: 
+Error {
+  message='value: expected string, got undefined
+  name='Error
+  stack='Error: value: expected string, got undefined
+    at tString (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\validatorPrimitives.js:58:9)
+    at C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\validatorPrimitives.js:107:21
+    at DispatcherConnection.dispatch (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\server\dispatchers\dispatcher.js:281:21)
+    at transport.onmessage (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\cli\driver.js:52:57)
+    at Immediate._onImmediate (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\transport.js:77:34)
+    at process.processImmediate (node:internal/timers:478:21)
+}
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:56)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:120)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:130)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:106)
+	at com.microsoft.playwright.impl.FrameImpl.fillImpl(FrameImpl.java:335)
+	at com.microsoft.playwright.impl.FrameImpl.lambda$fill$14(FrameImpl.java:325)
+	at com.microsoft.playwright.impl.LoggingSupport.lambda$withLogging$0(LoggingSupport.java:36)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:47)
+	at com.microsoft.playwright.impl.ChannelOwner.withLogging(ChannelOwner.java:89)
+	at com.microsoft.playwright.impl.LoggingSupport.withLogging(LoggingSupport.java:35)
+	at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:325)
+	at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:235)
+	at com.microsoft.playwright.Locator.fill(Locator.java:3046)
+	at pages.BasePage.type(BasePage.java:22)
+	at pages.LoginPage.login(LoginPage.java:16)
+	at tests.UITests.loginTest(UITests.java:20)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+	at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:249)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:76)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message='value: expected string, got undefined
+  name='Error
+  stack='Error: value: expected string, got undefined
+    at tString (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\validatorPrimitives.js:58:9)
+    at C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\validatorPrimitives.js:107:21
+    at DispatcherConnection.dispatch (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\server\dispatchers\dispatcher.js:281:21)
+    at transport.onmessage (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\cli\driver.js:52:57)
+    at Immediate._onImmediate (C:\Users\ADMINI~1\AppData\Local\Temp\playwright-java-9426528729290947438\package\lib\protocol\transport.js:77:34)
+    at process.processImmediate (node:internal/timers:478:21)
+}
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:259)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:211)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:118)
+	... 32 more
+]]></failure>
+    <system-out><![CDATA[20:38:19 [TestNG-test-Regression-1] INFO  tests.UITests - Running login test!!
+]]></system-out>
+  </testcase>
+</testsuite>
